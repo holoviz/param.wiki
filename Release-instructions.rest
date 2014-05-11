@@ -1,12 +1,14 @@
-How to make a new release of ``param``
+How to make a new release of param
 ======================================
 
 - [Insert important tasks such as review commit log, update release
   notes, etc!]
 
+- In param/__init__.py, update the release tuple to (A,B,C) and commit with a message like "Release vA.B.C"
+
 - Add the version number as a tag in git::
 
-   git tag -a 1.0.0 -m "Creating first official version."
+   git tag -a A.B.C -m "Release vA.B.C"
 
 - Push the tag to github::
 
