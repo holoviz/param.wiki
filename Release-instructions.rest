@@ -25,6 +25,8 @@ How to make a new release of param
 
    python setup.py sdist register upload
 
+- Check you can download and python setup.py install into a virtual env, try pip install, try pip install --upgrade etc...
+
 - [Insert important tasks such as update webpage...]
 
 - Publish Windows exe files on PyPi (from a Windows machine)::
@@ -32,3 +34,5 @@ How to make a new release of param
    (ensure git is available in your console)
    python setup.py bdist_wininst --plat-name=win32 --user-access-control=auto upload
    python setup.py bdist_wininst --plat-name=win-amd64 --user-access-control=auto upload
+
+- Check you can download and run the exe, that param installs ok and you can use it, etc...
