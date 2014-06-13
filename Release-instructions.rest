@@ -16,6 +16,11 @@ How to make a new release of param
 
    git push --tags origin master
 
+- Test creation of sdist and that it's got all the right stuff in it::
+
+   python setup.py sdist
+   cd dist; tar xvf param-A.B.C.tar.gz
+
 - Publish on PyPi::
 
    python setup.py sdist register upload
