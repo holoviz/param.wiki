@@ -9,6 +9,11 @@ Welcome to the param wiki!
 conda install -c ioam param
 ```
 
+build.sh
+```bash
+echo "Building"
+```
+
 meta.yaml:
 
 ```
