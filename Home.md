@@ -11,7 +11,8 @@ conda install -c ioam param
 
 build.sh
 ```bash
-echo "Building"
+#!/bin/bash
+$PYTHON setup.py install
 ```
 
 meta.yaml:
@@ -19,19 +20,24 @@ meta.yaml:
 ```
 package:
   name: param
-  version: 1.3.2
+  version: 1.4.0
 
 source:
-  git_url: https://github.com/ioam/param.git
-  git_tag: v1.3.2
+  path: .
 
 requirements:
   build:
     - python
     - setuptools
-    - jinja2
   run:
     - python
+
+test:
+  imports:
+    - param
+
+build:
+  noarch_python: True
 
 about:
   home: http://ioam.github.io/param/
