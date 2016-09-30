@@ -20,7 +20,7 @@ meta.yaml:
 ```
 package:
   name: param
-  version: 1.4.0
+  version: 1.4.1
 
 source:
   path: .
@@ -35,9 +35,6 @@ requirements:
 test:
   imports:
     - param
-
-build:
-  noarch_python: True
 
 about:
   home: http://ioam.github.io/param/
