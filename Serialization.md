@@ -1,4 +1,4 @@
-Notes on our existing serialization protocols: pickle and script_repr.
+Notes on our existing serialization protocols: pickle and script_repr. (The plan is to turn this page into official documentation.)
 
 pickle
 ------
