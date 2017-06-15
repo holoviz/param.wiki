@@ -1,6 +1,8 @@
 How to make a new release of param
 ======================================
 
+(Note: these instructions don't appear to have been updated to match what was actually done for recent releases...)
+
 - [Insert important tasks such as review commit log, update release
   notes, etc!]
 
@@ -36,3 +38,41 @@ How to make a new release of param
    python setup.py bdist_wininst --plat-name=win-amd64 --user-access-control=auto upload
 
 - Check you can download and run the exe, that param installs ok and you can use it, etc...
+
+- Publish conda package; notes below...
+
+```bash
+conda install -c ioam param
+```
+
+build.sh:
+```bash
+#!/bin/bash
+$PYTHON setup.py install
+```
+
+meta.yaml:
+```
+package:
+  name: param
+  version: 1.4.1
+
+source:
+  path: .
+
+requirements:
+  build:
+    - python
+    - setuptools
+  run:
+    - python
+
+test:
+  imports:
+    - param
+
+about:
+  home: http://ioam.github.io/param/
+  summary: Make your Python code clearer and more reliable by declaring Parameters
+  license: BSD
+```
