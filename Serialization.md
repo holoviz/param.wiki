@@ -1,4 +1,6 @@
-Notes on our existing serialization protocols: pickle and script_repr. (The plan is to turn this page into official documentation and move out of wiki.)
+Notes on our existing serialization protocols: pickle and script_repr. The plan is to turn this page into official documentation and move out of wiki.
+
+In overview, pickle's for serializing all state completely, while script_repr is for generating human-readable, runnable code (via ``eval``) that recreates important state but does not try to be complete. 
 
 pickle
 ------
